@@ -16,11 +16,12 @@ public class Arcane_Arena : ModuleRules
 			"EnhancedInput", "GameplayAbilities", "GameplayTags", "GameplayTasks", 
 			"Niagara", "OnlineSubsystem", "OnlineSubsystemUtils", "UMG",
 			"StateTreeModule", "GameplayStateTreeModule", "TargetingSystem",
+			"UnLua", "HTTP", "DeveloperSettings",
 		});
 
 		PrivateDependencyModuleNames.AddRange(new string[]
 		{
-			"Slate", "SlateCore"
+			"Slate", "SlateCore", "Json", "EngineSettings"
 		});
 
 		// Uncomment if you are using Slate UI

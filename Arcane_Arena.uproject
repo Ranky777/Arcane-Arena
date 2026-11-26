@@ -36,6 +36,10 @@
 		{
 			"Name": "TargetingSystem",
 			"Enabled": true
+		},
+		{
+			"Name": "UnLua",
+			"Enabled": true
 		}
 	],
 	"TargetPlatforms": [

@@ -12,6 +12,7 @@
 #include "Engine/GameViewportClient.h"
 #include "Framework/ArcaneGameMode.h"
 #include "GAS/ArcaneAbilitySystemComponent.h"
+#include "Hotfix/ArcaneHotfixClientComponent.h"
 #include "Player/ArcanePlayerState.h"   // Server RPC 里 GetPlayerState<AArcanePlayerState>() 需要完整类型
 #include "UI/ArcaneAbilityRangePreviewWidget.h"
 #include "Widgets/SViewport.h"
@@ -23,6 +24,11 @@ AArcanePlayerController::AArcanePlayerController()
 	DefaultMouseCursor = EMouseCursor::Crosshairs;
 	
 	SpectatorComponent = CreateDefaultSubobject<UArcaneSpectatorComponent>(TEXT("SpectatorComponent"));
+	
+	// 热更 UI/自动检查策略跟随 PlayerController
+	HotfixClientComponent = CreateDefaultSubobject<
+		UArcaneHotfixClientComponent>(
+		TEXT("HotfixClientComponent"));
 }
 
 void AArcanePlayerController::BeginPlay()

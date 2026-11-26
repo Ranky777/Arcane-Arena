@@ -9,6 +9,7 @@
 #include "GAS/ArcaneGameplayAbility.h"
 #include "ArcanePlayerController.generated.h"
 
+class UArcaneHotfixClientComponent;
 class UArcaneSpectatorComponent;
 class UArcaneAbilityRangePreviewWidget;
 class AArcaneCharacter;
@@ -99,6 +100,9 @@ public:
 	
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Arcane|Spectate")
 	TObjectPtr<UArcaneSpectatorComponent> SpectatorComponent;
+	
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Arcane|Hotfix")
+	TObjectPtr<UArcaneHotfixClientComponent> HotfixClientComponent;
 	
 	virtual void ShowAbilityRangePreview(AActor* SourceActor, float CastRange, float ImpactRadius) override;
 	virtual void HideAbilityRangePreview() override;
